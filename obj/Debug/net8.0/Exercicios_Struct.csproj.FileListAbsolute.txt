@@ -1,0 +1,15 @@
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.AssemblyInfoInputs.cache
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.AssemblyInfo.cs
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.sourcelink.json
+C:\Users\aluno\Downloads\Exercicios_Struct\bin\Debug\net8.0\Exercicios_Struct.exe
+C:\Users\aluno\Downloads\Exercicios_Struct\bin\Debug\net8.0\Exercicios_Struct.deps.json
+C:\Users\aluno\Downloads\Exercicios_Struct\bin\Debug\net8.0\Exercicios_Struct.runtimeconfig.json
+C:\Users\aluno\Downloads\Exercicios_Struct\bin\Debug\net8.0\Exercicios_Struct.dll
+C:\Users\aluno\Downloads\Exercicios_Struct\bin\Debug\net8.0\Exercicios_Struct.pdb
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.dll
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\refint\Exercicios_Struct.dll
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.pdb
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\Exercicios_Struct.genruntimeconfig.cache
+C:\Users\aluno\Downloads\Exercicios_Struct\obj\Debug\net8.0\ref\Exercicios_Struct.dll

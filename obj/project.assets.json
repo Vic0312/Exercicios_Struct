@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aluno\\Desktop\\Exercicios_Struct\\Exercicios_Struct.csproj",
+      "projectUniqueName": "C:\\Users\\aluno\\Downloads\\Exercicios_Struct\\Exercicios_Struct.csproj",
       "projectName": "Exercicios_Struct",
-      "projectPath": "C:\\Users\\aluno\\Desktop\\Exercicios_Struct\\Exercicios_Struct.csproj",
+      "projectPath": "C:\\Users\\aluno\\Downloads\\Exercicios_Struct\\Exercicios_Struct.csproj",
       "packagesPath": "C:\\Users\\aluno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\aluno\\Desktop\\Exercicios_Struct\\obj\\",
+      "outputPath": "C:\\Users\\aluno\\Downloads\\Exercicios_Struct\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\aluno\\AppData\\Roaming\\NuGet\\NuGet.Config"
